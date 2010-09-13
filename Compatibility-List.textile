@@ -1,0 +1,1 @@
+Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP port, so any issues there will more than likely be carried over.
