@@ -13,3 +13,4 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. 2039 - Riviera - The Promised Land - (U)|<. Nokia 5230|=. *{color:red}Negative* |<. it doesn't work |<.|<. black screen |
 |<. 0858 - Marie, Elie & Anis no Atelier - Soyokaze Kara no Dengon (J)|<. Nokia 5230|=. *{color:green}OK* |<. it works |<.|<.|
 |<. 2125 - Super Robot Taisen J (J)|<. Nokia 5230|=. *{color:green}OK* |<. it works |<.|<.|
+|<. 0171 - Golden Sun (UE)|<. Nokia 5230|=. *{color:green}OK* |<. it works |<.|<.|
