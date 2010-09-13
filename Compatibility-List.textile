@@ -7,10 +7,14 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. CIMA - The Enemy (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
 |<. Crash Bandicoot XS|<. Nokia 5800|=. *{color:orange}halfway* |<. v0.5|<. Qt 4.6|<. Bluescreen while story get explained|
 |<. Dragonball Z - Thhe Legacy of Goku 2|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
-|<. Driver 2 (E)|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Driver 2 (E)|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 |<. Driver 3|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
 |<. Earthworm Jim|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Blackscreen in menu, Game freezes|
 |<. Earthworm Jim 2|<. Nokia 5800|=. *{color:orange}halfway* |<. v0.5|<. Qt 4.6|<.Bluescreen in menu|
+|<. F-Zero - GP Legend|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. FIFA 2005|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. FIFA 2006|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Extremely slow|
+|<. FIFA 2007|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Extremely slow|
 |<. Final Fantasy 4|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Final Fantasy 5|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Final Fantasy 6|<. N97|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
