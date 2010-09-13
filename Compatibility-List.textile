@@ -56,7 +56,6 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Rolan Garros 2002|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works, Intro Bluescreen|
 |<. Serious Sam Advance |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Intro Bluescreen, Game is slow|
 |<. Simpsons - Road Rage|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
-|<. Serious Sam Advance |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Introl Bluescreen, Game is slow|
 |<. Sonic Battle |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Battles are not starting|
 |<. Sonic The Hedgehog Genesis|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 |<. Spiderman 3|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
