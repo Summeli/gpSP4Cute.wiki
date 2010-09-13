@@ -22,6 +22,7 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Final Fantasy 6|<. N97|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Final Fantasy Tactics Advance (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading |
 |<. Finding Nemo|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Bluescreen bug in menu|
+|<. Fire Emblem-Sealed Sword(E)|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.It works|
 |<. Fire Emblem (U)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Fire Emblem - The Sacred Stones (E)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Ford Racing 3|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
@@ -48,6 +49,7 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Need for Speed - Most Wanted |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
 |<. Need for Speed - Underground |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
 |<. One Piece|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. Onimusha Tactics|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.black screen after intro|
 |<. Pokemon Smaragd (D) |<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
 |<. Prince of Persia- Sands of Time|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 |<. Rayman 3 (D, F, E)|<. Samsung I8910|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. blue Screen|
@@ -73,8 +75,6 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. The Legend of Zelda - The Minish Cap (D, F, E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Tom Clancys Rainbow Six - Rogue Spear (U)|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Font Problem|
 |<. Virtua Tennis|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
-|<. Onimusha Tactics|<. Nokia 5800|=. *{color:red}Negative* |<. v0.6|<. Qt 4.6|<.black screen after intro|
-|<. Fire Emblem-Sealed Sword(E)|<. Nokia 5800|=. *{color:green}OK* |<. v0.6|<. Qt 4.6|<.It works|
 *{color:green}OK* = If games works without any bugs and bluescreen problem.
 *{color:orange}Halfway*  = if games are working with small bugs
 *{color:red}Negative* = if games is not playable because of freezing or restart
