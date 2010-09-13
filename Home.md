@@ -1,0 +1,1 @@
+Welcome to the gpSP4Symbian wiki!
