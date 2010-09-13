@@ -2,7 +2,10 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 
 {background:#ddd}. |_. GAME |_. PHONE |_. Status |_. Emu Version |_. QT Version|_. Comments |
 |<. Advance Wars |<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works  |
+|<. Batman Begins|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. bluescreen problem in menu, restart while playing|
+|<. Cars - Hook International|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. Works|
 |<. CIMA - The Enemy (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
+|<. Crash Bandicoot XS|<. Nokia 5800|=. *{color:orange}halfway* |<. v0.5|<. Qt 4.6|<. Bluescreen while Story|
 |<. Driver 2 (E)|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Final Fantasy 4|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Final Fantasy 5|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
