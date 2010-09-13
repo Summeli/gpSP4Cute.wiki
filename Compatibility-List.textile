@@ -2,17 +2,18 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 
 {background:#ddd}. |_. GAME |_. PHONE |_. Status |_. Emu Version |_. QT Version|_. Comments |
 |<. Advance Wars |<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works  |
-|<. Mario Kart |<. N97|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
+|<. CIMA - The Enemy (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
+|<. Driver 2 (E)|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Final Fantasy 4|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Final Fantasy 5|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Final Fantasy 6|<. N97|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
-|<. 1141 - Final Fantasy Tactics Advance (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading |
-|<. 0401 - Lunar Legend (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
-|<. 0432 - Tactics Ogre - The Knight of Loids (U)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
-|<. 1281 - CIMA - The Enemy (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
-|<. 2039 - Riviera - The Promised Land - (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
-|<. 0858 - Marie, Elie & Anis no Atelier - Soyokaze Kara no Dengon (J)|<. Nokia 5230|=. *{color:green}Negative* |<. v0.5|<. Qt 4.6|<. no respond when loading map|
-|<. 2125 - Super Robot Taisen J (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
-|<. 0171 - Golden Sun (UE)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
-|<. 1235 - Fire Emblem (U)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
-|<. 2215 - Fire Emblem - The Sacred Stones (E)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Final Fantasy Tactics Advance (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading |
+|<. Fire Emblem (U)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Fire Emblem - The Sacred Stones (E)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Golden Sun (UE)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Lunar Legend (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Marie, Elie & Anis no Atelier - Soyokaze Kara no Dengon (J)|<. Nokia 5230|=. *{color:green}Negative* |<. v0.5|<. Qt 4.6|<. no respond when loading map|
+|<. Mario Kart |<. N97|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
+|<. Riviera - The Promised Land - (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
+|<. Super Robot Taisen J (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Tactics Ogre - The Knight of Loids (U)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
