@@ -17,3 +17,4 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Riviera - The Promised Land - (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
 |<. Super Robot Taisen J (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Tactics Ogre - The Knight of Loids (U)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Tom Clancys Rainbow Six - Rogue Spear (U)|<. Nokia 5800|=. *{color:orange}halfway* |<. v0.5|<. Qt 4.6|<.Font Problem|
