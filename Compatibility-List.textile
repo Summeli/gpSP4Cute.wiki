@@ -12,7 +12,7 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Earthworm Jim|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Blackscreen in menu, Game freezes|
 |<. Earthworm Jim 2|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Bluescreen in menu|
 |<. F-Zero - GP Legend|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
-|<. FIFA 2005|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. FIFA 2005|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Bluescreen bug in freekick|
 |<. FIFA 2006|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Extremely slow|
 |<. FIFA 2007|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Extremely slow|
 |<. Final Fantasy 4|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
