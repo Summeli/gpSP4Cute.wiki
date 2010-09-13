@@ -6,8 +6,8 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Cars - Hook International|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. Works|
 |<. CIMA - The Enemy (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
 |<. Crash Bandicoot XS|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<. Bluescreen while story get explained|
-|<. Dragonball Z - Thhe Legacy of Goku 2|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 |<. Crash of the Titans (D, E, F)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. Dragonball Z - Thhe Legacy of Goku 2|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 |<. Driver 2 (E)|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 |<. Driver 3|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
 |<. Earthworm Jim|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Blackscreen in menu, Game freezes|
@@ -31,13 +31,13 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Marie, Elie & Anis no Atelier - Soyokaze Kara no Dengon (J)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. no respond when loading map|
 |<. Mario Kart |<. N97, Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
 |<. Pokemon Smaragd (D) |<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
-|<. Riviera - The Promised Land - (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
 |<. Rayman 3 (D, F, E)|<. Samsung I8910|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. blue Screen|
+|<. Riviera - The Promised Land - (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
 |<. Super Robot Taisen J (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Super Mario Advance 4 - Super Mario Bros 3 (D, F, E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Tactics Ogre - The Knight of Loids (U)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
-|<. The Legend of Zelda - The Minish Cap (D, F, E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Tekken Advance (E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. The Legend of Zelda - The Minish Cap (D, F, E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Tom Clancys Rainbow Six - Rogue Spear (U)|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Font Problem|
 
 *{color:green}OK* = If games works without any bugs and bluescreen problem.
