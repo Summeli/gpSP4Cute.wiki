@@ -24,6 +24,7 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Fire Emblem - The Sacred Stones (E)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Ford Racing 3|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
 |<. Golden Sun (UE)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
+|<. Grand Theft Auto Advance|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Exits while the story gets explaind|
 |<. Lunar Legend (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Marie, Elie & Anis no Atelier - Soyokaze Kara no Dengon (J)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. no respond when loading map|
 |<. Mario Kart |<. N97|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
