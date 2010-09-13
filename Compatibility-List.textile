@@ -12,6 +12,7 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Driver 3|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
 |<. Earthworm Jim|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Blackscreen in menu, Game freezes|
 |<. Earthworm Jim 2|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Bluescreen in menu|
+|<. F1 2002|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Bluescreen bug in menu|
 |<. F-Zero - GP Legend|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 |<. FIFA 2005|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Bluescreen bug in freekick/goal kick/repeating videos|
 |<. FIFA 2006|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Extremely slow|
@@ -26,10 +27,23 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Ford Racing 3|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
 |<. Golden Sun (UE)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Grand Theft Auto Advance|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Exits while the story gets explaind|
+|<. Harvest Moon- Friends of Mineral Town|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. Increbilde Hulk|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. International Superstart Soccer Advance|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. Invincible Iron Man|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<Game doesnt start|
+|<. Iridion 3D|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works, takes a lil bit to start|
+|<. James Bond 007 - Nightfire|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<Full Bluescreen|
+|<. Jurassic Park 3 - The DNA Factor|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<Game doesn't start|
 |<. Legend of Zelda, The - A Link To The Past Four Swords (D, F, E)|<. Samsung I8910|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.After introducing sequence the colors are wrong and the game freezes|
 |<. Lunar Legend (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Marie, Elie & Anis no Atelier - Soyokaze Kara no Dengon (J)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. no respond when loading map|
 |<. Mario Kart |<. N97, Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
+|<. Mario Party Advanced<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<Later (about 5 minute) game restart or freezees|
+|<. Max Payne- The Fall of Max Payne|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<Game doesnt start|
+|<. Medal of Honor - Infiltrator|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. Metroid Fusion|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<After story, game freezes|
+|<. Mortal Kombat - Tournament Edition |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Game doesnt start|
+|<. NBA Jam 2002 |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Game doesnt start|
 |<. Pokemon Smaragd (D) |<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
 |<. Rayman 3 (D, F, E)|<. Samsung I8910|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. blue Screen|
 |<. Riviera - The Promised Land - (U)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. black screen when loading|
@@ -39,6 +53,7 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Tekken Advance (E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. The Legend of Zelda - The Minish Cap (D, F, E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Tom Clancys Rainbow Six - Rogue Spear (U)|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Font Problem|
+|<. Virtua Tennis|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 
 *{color:green}OK* = If games works without any bugs and bluescreen problem.
 *{color:orange}Halfway*  = if games are working with small bugs
