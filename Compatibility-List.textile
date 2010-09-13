@@ -38,10 +38,10 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Lunar Legend (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Marie, Elie & Anis no Atelier - Soyokaze Kara no Dengon (J)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. no respond when loading map|
 |<. Mario Kart |<. N97, Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
-|<. Mario Party Advanced|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|< Later (about 5 minute) game restart or freezees|
-|<. Max Payne- The Fall of Max Payne|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|< Game doesnt start|
+|<. Mario Party Advanced|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Later (about 5 minute) game restart or freezees|
+|<. Max Payne- The Fall of Max Payne|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Game doesnt start|
 |<. Medal of Honor - Infiltrator|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
-|<. Metroid Fusion|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|< After story, game freezes|
+|<. Metroid Fusion|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.After story, game freezes|
 |<. Mortal Kombat - Tournament Edition |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Game doesnt start|
 |<. NBA Jam 2002 |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Game doesnt start|
 |<. Need for Speed - Carbon |<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
