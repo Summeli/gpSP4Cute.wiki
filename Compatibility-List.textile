@@ -73,7 +73,7 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. The Legend of Zelda - The Minish Cap (D, F, E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Tom Clancys Rainbow Six - Rogue Spear (U)|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Font Problem|
 |<. Virtua Tennis|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
-
+|<. Onimusha Tactics|<. Nokia 5800|=. *{color:red}Negative* |<. v0.6|<. Qt 4.6|<.black screen after intro|
 *{color:green}OK* = If games works without any bugs and bluescreen problem.
 *{color:orange}Halfway*  = if games are working with small bugs
 *{color:red}Negative* = if games is not playable because of freezing or restart
