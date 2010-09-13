@@ -2,3 +2,4 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 
 {background:#ddd}. |_. GAME |_. Status |_. Comments |
 |<. Mario Kart |=. *{color:green}OK* |<. it works |
+|<. Final Fantasy 6 |=. *{color:green}OK* |<. |
