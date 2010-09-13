@@ -36,8 +36,10 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. James Bond 007 - Nightfire|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Full Bluescreen|
 |<. Jurassic Park 3 - The DNA Factor|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Game doesn't start|
 |<. Legend of Zelda, The - A Link To The Past Four Swords (D, F, E)|<. Samsung I8910|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.After introducing sequence the colors are wrong and the game freezes|
+|<. Lego Racers 2(E)|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.It works|
 |<. Lunar Legend (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Marie, Elie & Anis no Atelier - Soyokaze Kara no Dengon (J)|<. Nokia 5230|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<. no respond when loading map|
+|<.  Mario & Luigi - Superstar Saga (E)|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Freezes during any the battle|
 |<. Mario Kart |<. N97, Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<. it works |
 |<. Mario Party Advanced|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Later (about 5 minute) game restart or freezees|
 |<. Max Payne- The Fall of Max Payne|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Game doesnt start|
