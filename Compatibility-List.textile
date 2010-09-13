@@ -41,6 +41,6 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Tom Clancys Rainbow Six - Rogue Spear (U)|<. Nokia 5800|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.Font Problem|
 |<. Legend of Zelda, The - A Link To The Past Four Swords (D, F, E)|<. Samsung I8910|=. *{color:orange}Halfway* |<. v0.5|<. Qt 4.6|<.After introducing sequence the colors are wrong and the game freezes|
 
-"{color:green}OK" = If games works without any bugs and bluescreen problem.
-{color:orange}Halfway = if games are working with small bugs
-{color:red}Negative = if games is not playable because of freezing or restart
+*{color:green}OK* = If games works without any bugs and bluescreen problem.
+*{color:orange}Halfway*  = if games are working with small bugs
+*{color:red}Negative* = if games is not playable because of freezing or restart
