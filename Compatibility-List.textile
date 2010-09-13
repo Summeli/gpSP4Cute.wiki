@@ -68,6 +68,7 @@ Stub page for a compatibility list of all ROMs - bare in mind this is a gpSP por
 |<. Star Wars Episode III - Revenge if The Sith|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works, Intro Bluescreen|
 |<. Street-Fighter 2 - Turbo Revival|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
 |<. Street-Fighter Alpha 3|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works|
+|<. Summon Night - Swordcraft Story (U)|<. Nokia 5800|=. *{color:red}Negative* |<. v0.5|<. Qt 4.6|<.Freezes during Choice of the character|
 |<. Super Robot Taisen J (J)|<. Nokia 5230|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Super Mario Advance 4 - Super Mario Bros 3 (D, F, E)|<. Samsung I8910|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.it works|
 |<. Superman Returns - Fortress of Solitude|<. Nokia 5800|=. *{color:green}OK* |<. v0.5|<. Qt 4.6|<.Works, but a really bad game|
