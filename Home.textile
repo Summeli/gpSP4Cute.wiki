@@ -1,3 +1,4 @@
 Welcome to the gpSP4Symbian wiki!
 
 [[gpSP for Symbian^3 compatibility list]]
+[[gpsp for S60 5th edition compatibility list]]
