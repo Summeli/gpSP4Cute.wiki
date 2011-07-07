@@ -4,7 +4,7 @@
 ! scope="col" | Status
 ! scope="col" | Comment
 |-
-| Super Mario Kart || OK || it works
+| Mario Kart || OK || it works
 |-
 | Mario Advanced 2 || OK || it works 
 |-
