@@ -25,4 +25,6 @@
 | Tekken Advance || OK || it works
 |-
 | Street Fighter Alpha 3 || OK || it works
+|-
+| Golden Sun 2 || Not OK || Restarts non-stop
 |}
