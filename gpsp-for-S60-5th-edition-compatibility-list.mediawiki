@@ -8,6 +8,8 @@
 |-
 | Mario Advanced 2 || OK || it works 
 |-
+| Mario & Luigi: Superstar Saga || OK || it works
+|-
 | Super Mario Advanced 3 || OK || it works 
 |-
 | Super Mario Advance 4 || OK || it works
