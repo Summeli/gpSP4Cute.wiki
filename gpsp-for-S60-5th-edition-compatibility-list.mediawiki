@@ -26,5 +26,5 @@
 |-
 | Street Fighter Alpha 3 || OK || it works
 |-
-| Golden Sun 2 || Not OK || restarts non-stop
+| Golden Sun 2 || not OK || restarts non-stop
 |}
