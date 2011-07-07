@@ -6,17 +6,21 @@
 |-
 | Super Mario Kart || OK || it works
 |-
-| Mario Advanced 3 || OK || it works 
+| Mario Advanced 2 || OK || it works 
+|-
+| Super Mario Advanced 3 || OK || it works 
+|-
+| Super Mario Advance 4 || OK || it works
 |-
 | Mario Party Advance || OK || it works
 |-
 | Kirby and the Amazing Mirror || OK || it works
-|-
-| Super Mario Advance 4 || OK || it works
 |-
 | Wario Ware Inc. || OK || it works
 |-
 | Pokémon Emerald || OK || it works
 |-
 | Tekken Advance || OK || it works
+|-
+| Street Fighter Alpha 3 || OK || it works
 |}
