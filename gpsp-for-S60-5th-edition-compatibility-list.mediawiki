@@ -27,4 +27,6 @@
 | Street Fighter Alpha 3 || OK || it works
 |-
 | Golden Sun 2 || not OK || restarts non-stop
+|-
+| KH: Chain of Memories || OK || it works
 |}
