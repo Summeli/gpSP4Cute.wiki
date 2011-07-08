@@ -29,4 +29,10 @@
 | Golden Sun 2 || not OK || restarts non-stop
 |-
 | KH: Chain of Memories || OK || it works
+|-
+| Donkey Kong - Country || OK || it works
+|-
+| Donkey Kong - Country 2 || not OK || stuck on cover
+|-
+| Donkey Kong - Country 3 || OK || it works
 |}
