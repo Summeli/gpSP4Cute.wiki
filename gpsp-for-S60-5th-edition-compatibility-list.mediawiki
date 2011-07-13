@@ -37,4 +37,23 @@
 | Donkey Kong - Country 3 || OK || it works
 |-
 | Mario Tennis Advance - Power Tour || not OK || restarts non-stop
-|}
+|-
+| Medal of Honor - Underground || OK || it works
+|-
+| Mega-Man Battle Network 3 - Blue || OK || it works
+|-
+| Next Generation Tennis || OK || it works
+|-
+| Pac-Man Collection || OK || it works
+|-
+| Baseball Advance || OK || it works
+|-
+| Digimon Battle Spirit 2 -  Rising Sun || OK || it works
+|-
+| Davis Cup || OK || it works
+|-
+| Banjo Kazooie - Grunty_s Revenge || OK || it works
+|-
+| Cars Mater National || OK || it works
+|-
+| }
