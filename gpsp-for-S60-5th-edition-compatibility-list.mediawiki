@@ -37,4 +37,6 @@
 | Donkey Kong - Country 3 || OK || it works
 |-
 | Mario Tennis Advance - Power Tour || not OK || restarts non-stop
+|-
+| Final Fantasy I & II: Dawn of Souls || OK || it works
 |}
