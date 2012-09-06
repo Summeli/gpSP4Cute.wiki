@@ -7,4 +7,6 @@
 | Super Mario Kart || OK || it works
 |-
 | Mario Advanced 3 || OK || it works 
+|-
+| Pokemon Fire Rad (E)|| OK || it works
 |}
