@@ -39,4 +39,8 @@
 | Mario Tennis Advance - Power Tour || not OK || restarts non-stop
 |-
 | Final Fantasy I & II: Dawn of Souls || OK || it works
+|-
+| The Legend of Zelda: The Minish Cap || OK ||It  works
+|-
+| Advance Wars || OK ||Bluish color on start screen,game ok.
 |}
