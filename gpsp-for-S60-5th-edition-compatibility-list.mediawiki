@@ -40,7 +40,9 @@
 |-
 | Final Fantasy I & II: Dawn of Souls || OK || it works
 |-
+| Pac-Man Collection || OK || it works
+|-
 | The Legend of Zelda: The Minish Cap || OK ||It  works
 |-
-| Advance Wars || OK ||Bluish color on start screen,game ok.
+| Advance Wars || OK ||Bluish color on start screen,game ok
 |}
