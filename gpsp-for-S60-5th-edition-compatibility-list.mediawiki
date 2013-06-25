@@ -10,7 +10,15 @@
 |-
 | Banjo Kazooie Grunty's Revenge || Not OK || It doesn't work
 |-
+| Bible Game || OK || It works
+|-
+| Capcom Classics - Mini Mix || Good || Menu has texture glitches,gameplay ok
+|-
 | Castlevania - Circle of the Moon || OK || It works
+|-
+| Classic NES - Super Mario Bros. || Not OK || Bad Jump error
+|-
+| Crazy Taxi - Catch a Ride || Not OK || Texture glitches,freezes at beggining
 |-
 | Doom || Good || Glitched textures,gameplay ok
 |-
@@ -19,6 +27,8 @@
 | Donkey Kong - Country 2 || Not OK || Stuck on cover
 |-
 | Donkey Kong - Country 3 || OK || It works
+|-
+| Duke Nukem Advance || Not OK || Menu works,gameplay freezes
 |-
 | Final Fantasy I & II: Dawn of Souls || OK || It works
 |-
@@ -40,6 +50,10 @@
 |-
 | Mario Tennis Advance - Power Tour || Not OK || Restarts non-stop
 |-
+| Mario vs. Donkey Kong || Not OK || Cutscenes & menu works,freezes on gameplay
+|-
+| Metroid - Fusion || Not OK || Cutscenes & menu works,freezes on gameplay
+|-
 | Metroid - Zero Mission || OK || It works
 |-
 | Pac-Man Collection || OK || It works
@@ -47,6 +61,8 @@
 | Pokémon Emerald || OK || It works
 |-
 | Pokémon Mystery Dungeon: Red Team Rescue || OK || It works
+|-
+| Sonic the Hedgehog - Genesis || Good || It works,may have factory glitches
 |-
 | Space Invaders || Not OK || Freezes on start screen
 |-
@@ -59,6 +75,8 @@
 | Super Mario Advance 4 - Super Mario Bros.3 || OK || It works
 |-
 | Tekken Advance || OK || It works
+|-
+| The Legend of Zelda: A Link to the Past & Four Swords || OK || It works,may have sound and texture glitches
 |-
 | The Legend of Zelda: The Minish Cap || OK || It  works
 |-
