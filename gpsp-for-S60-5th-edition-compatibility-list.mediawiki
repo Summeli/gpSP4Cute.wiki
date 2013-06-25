@@ -4,31 +4,7 @@
 ! scope="col" | Status
 ! scope="col" | Comment
 |-
-| Mario Kart || OK || it works
-|-
-| Mario Advanced 2 || OK || it works 
-|-
-| Mario & Luigi: Superstar Saga || OK || it works
-|-
-| Super Mario Advanced 3 || OK || it works 
-|-
-| Super Mario Advance 4 || OK || it works
-|-
-| Mario Party Advance || OK || it works
-|-
-| Kirby and the Amazing Mirror || OK || it works
-|-
-| Wario Ware Inc. || OK || it works
-|-
-| Pokémon Emerald || OK || it works
-|-
-| Tekken Advance || OK || it works
-|-
-| Street Fighter Alpha 3 || OK || it works
-|-
-| Golden Sun 2 || not OK || restarts non-stop
-|-
-| KH: Chain of Memories || OK || it works
+| Advance Wars || OK ||Bluish color on start screen,game ok
 |-
 | Donkey Kong - Country || OK || it works
 |-
@@ -36,13 +12,41 @@
 |-
 | Donkey Kong - Country 3 || OK || it works
 |-
-| Mario Tennis Advance - Power Tour || not OK || restarts non-stop
-|-
 | Final Fantasy I & II: Dawn of Souls || OK || it works
+|-
+| Game & Watch Collection 4 || OK || it works 
+|-
+| Golden Sun 2 || not OK || restarts non-stop
+|-
+| Kingdom Hearts: Chain of Memories || OK || it works
+|-
+| Kirby and the Amazing Mirror || OK || it works
+|-
+| Mario Kart || OK || it works
+|-
+| Mario & Luigi: Superstar Saga || OK || it works
+|-
+| Mario Party Advance || OK || it works
+|-
+| Mario Tennis Advance - Power Tour || not OK || restarts non-stop
 |-
 | Pac-Man Collection || OK || it works
 |-
+| Pokémon Emerald || OK || it works
+|-
+| Street Fighter Alpha 3 || OK || it works
+|-
+| Super Mario Advanced 2 || OK || it works 
+|-
+| Super Mario Advanced 3 || OK || it works 
+|-
+| Super Mario Advance 4 || OK || it works
+|-
+| Tekken Advance || OK || it works
+|-
 | The Legend of Zelda: The Minish Cap || OK ||It  works
 |-
-| Advance Wars || OK ||Bluish color on start screen,game ok
+| V-Rally 3 || Good ||Colors are changed to blue and black
+|-
+| Wario Ware Inc. || OK || it works
 |}
