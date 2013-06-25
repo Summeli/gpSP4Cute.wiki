@@ -4,7 +4,15 @@
 ! scope="col" | Status
 ! scope="col" | Comment
 |-
-| Advance Wars || OK ||Bluish color on start screen,game ok
+| Activision Anthology || Not OK || Game menu ok,games have glitched textures,may freeze
+|-
+| Advance Wars || OK || Bluish color on start screen,game ok
+|-
+| Banjo Kazooie Grunty's Revenge || Not OK || It doesn't work
+|-
+| Castlevania - Circle of the Moon || OK || It works
+|-
+| Doom || Good || Glitched textures,gameplay ok
 |-
 | Donkey Kong - Country || OK || It works
 |-
@@ -28,7 +36,11 @@
 |-
 | Mario Party Advance || OK || It works
 |-
+| Mario Pinball Land || OK || It works
+|-
 | Mario Tennis Advance - Power Tour || Not OK || Restarts non-stop
+|-
+| Metroid - Zero Mission || OK || It works
 |-
 | Pac-Man Collection || OK || It works
 |-
@@ -48,7 +60,7 @@
 |-
 | The Legend of Zelda: The Minish Cap || OK || It  works
 |-
-| V-Rally 3 || Good ||Colors are changed to blue and black
+| V-Rally 3 || Good ||Glitched textures,gameplay ok
 |-
 | Wario Ware Inc.:Mega Microgame$ || OK || It works
 |}
