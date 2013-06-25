@@ -46,6 +46,8 @@
 |-
 | Pokémon Emerald || OK || It works
 |-
+| Pokémon Mystery Dungeon: Red Team Rescue || OK || It works
+|-
 | Space Invaders || Not OK || Freezes on start screen
 |-
 | Street Fighter Alpha 3 || OK || It works
