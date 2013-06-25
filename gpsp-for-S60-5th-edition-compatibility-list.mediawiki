@@ -40,9 +40,9 @@
 |-
 | Super Mario Advance 2 - Super Mario World || OK || It works 
 |-
-| Super Mario Advanced 3 || OK || It works 
+| Super Mario Advanced 3 - Yoshi's Island || OK || It works 
 |-
-| Super Mario Advance 4 || OK || It works
+| Super Mario Advance 4 - Super Mario Bros.3 || OK || It works
 |-
 | Tekken Advance || OK || It works
 |-
@@ -50,5 +50,5 @@
 |-
 | V-Rally 3 || Good ||Colors are changed to blue and black
 |-
-| Wario Ware Inc. || OK || It works
+| Wario Ware Inc.:Mega Microgame$ || OK || It works
 |}
