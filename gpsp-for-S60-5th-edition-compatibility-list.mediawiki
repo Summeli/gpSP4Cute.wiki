@@ -6,47 +6,49 @@
 |-
 | Advance Wars || OK ||Bluish color on start screen,game ok
 |-
-| Donkey Kong - Country || OK || it works
+| Donkey Kong - Country || OK || It works
 |-
-| Donkey Kong - Country 2 || not OK || stuck on cover
+| Donkey Kong - Country 2 || Not OK || Stuck on cover
 |-
-| Donkey Kong - Country 3 || OK || it works
+| Donkey Kong - Country 3 || OK || It works
 |-
-| Final Fantasy I & II: Dawn of Souls || OK || it works
+| Final Fantasy I & II: Dawn of Souls || OK || It works
 |-
-| Game & Watch Collection 4 || OK || it works 
+| Game & Watch Collection 4 || OK || It works 
 |-
-| Golden Sun 2 || not OK || restarts non-stop
+| Golden Sun 2 || Not OK || Restarts non-stop
 |-
-| Kingdom Hearts: Chain of Memories || OK || it works
+| Kingdom Hearts: Chain of Memories || OK || It works
 |-
-| Kirby and the Amazing Mirror || OK || it works
+| Kirby and the Amazing Mirror || OK || It works
 |-
-| Mario Kart || OK || it works
+| Mario Kart: Super Circuit || OK || It works
 |-
-| Mario & Luigi: Superstar Saga || OK || it works
+| Mario & Luigi: Superstar Saga || OK || It works
 |-
-| Mario Party Advance || OK || it works
+| Mario Party Advance || OK || It works
 |-
-| Mario Tennis Advance - Power Tour || not OK || restarts non-stop
+| Mario Tennis Advance - Power Tour || Not OK || Restarts non-stop
 |-
-| Pac-Man Collection || OK || it works
+| Pac-Man Collection || OK || It works
 |-
-| Pokémon Emerald || OK || it works
+| Pokémon Emerald || OK || It works
 |-
-| Street Fighter Alpha 3 || OK || it works
+| Space Invaders || Not OK || Freezes on start screen
 |-
-| Super Mario Advanced 2 || OK || it works 
+| Street Fighter Alpha 3 || OK || It works
 |-
-| Super Mario Advanced 3 || OK || it works 
+| Super Mario Advance 2 - Super Mario World || OK || It works 
 |-
-| Super Mario Advance 4 || OK || it works
+| Super Mario Advanced 3 || OK || It works 
 |-
-| Tekken Advance || OK || it works
+| Super Mario Advance 4 || OK || It works
 |-
-| The Legend of Zelda: The Minish Cap || OK ||It  works
+| Tekken Advance || OK || It works
+|-
+| The Legend of Zelda: The Minish Cap || OK || It  works
 |-
 | V-Rally 3 || Good ||Colors are changed to blue and black
 |-
-| Wario Ware Inc. || OK || it works
+| Wario Ware Inc. || OK || It works
 |}
