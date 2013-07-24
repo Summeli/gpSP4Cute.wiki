@@ -36,6 +36,10 @@
 |-
 | Golden Sun 2 || Not OK || Restarts non-stop
 |-
+| Iridion 3D || OK || Minor picture glitch,gameplay OK
+|-
+| Iridion II || Not OK ||Freezes in menu
+|-
 | Kingdom Hearts: Chain of Memories || OK || It works
 |-
 | Kirby and the Amazing Mirror || OK || It works
@@ -61,6 +65,10 @@
 | Pokémon Emerald || OK || It works
 |-
 | Pokémon Mystery Dungeon: Red Team Rescue || OK || It works
+|-
+| R-Type III || OK || It works
+|-
+| Sonic Advance || OK || It works,Chao Garden may not
 |-
 | Sonic the Hedgehog - Genesis || Good || It works,may have factory glitches
 |-
