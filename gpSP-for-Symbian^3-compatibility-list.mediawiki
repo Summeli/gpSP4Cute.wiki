@@ -10,5 +10,5 @@
 |-
 | Pokemon Fire Rad (E)|| OK || it works
 |-
-| Final Fantasy 6 advance (E)|| OK || it works || you can even apply ips patches
+| Final Fantasy 6 advance (E)|| OK || it works || inverted or broken color issue || you can even apply ips patches
 |}
