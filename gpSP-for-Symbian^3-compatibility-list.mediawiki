@@ -9,4 +9,6 @@
 | Mario Advanced 3 || OK || it works 
 |-
 | Pokemon Fire Rad (E)|| OK || it works
+|-
+| Final Fantasy 6 advance (E)|| OK || it works || you can even apply ips patches
 |}
